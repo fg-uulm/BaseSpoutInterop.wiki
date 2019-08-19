@@ -51,6 +51,7 @@ The renderers are running on the respective participating nodes locally. They co
 
 Based on the year-1 review of the project, some specific areas are to be worked on in the future:
 * Improving the system (robustness) and software packaging to a more production-ready state
+* Making the VR part more generic to be usable for other project partners (e.g. tool abstractions, comm protocols)
 * Switching to an own networking solution (instead of Photon), which HLRS has to develop
 * Implementing and integrating with the Kolab "platform", for proper session / user handling and increased privacy and data security.
 
