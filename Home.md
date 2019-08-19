@@ -4,10 +4,15 @@ This repo contains the VR software part for the scientific visualization and col
 
 # Contents
 
-* System Requirements
-* Quick Start
-* Future Work
+* [System Architecture](#architecture)
+* [System Requirements](#requirements)
+* [Quick Start](#quickstart)
+* [Future Work](#futurework)
 
-# System Architecture Overview
+<a name="architecture"></a># System Architecture Overview
 
+<a name="requirements"></a># System Requirements
 
+<a name="quickstart"></a># Quick Start
+
+<a name="futurework"></a># Future Work
